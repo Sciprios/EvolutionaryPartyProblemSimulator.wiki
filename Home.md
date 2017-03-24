@@ -5,5 +5,5 @@ This wiki contains both high and low level designs for developers generating ext
 ## Navigation
 | **Getting Started** | **Architecture** |
 | --------------- | ------------ |
-| Getting Started | Architecture Documentation |
+| [Getting Started](https://github.com/Sciprios/EvolutionaryPartyProblemSimulator/wiki/Getting-Started) | [Architecture Documentation](https://github.com/Sciprios/EvolutionaryPartyProblemSimulator/wiki/Architecture) |
 | Users guide for setting up and using the simulator. | Technical details surrounding the packages provided and the classes. |
